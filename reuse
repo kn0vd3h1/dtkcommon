@@ -1,0 +1,5 @@
+#!/bin/bash
+# SPDX-FileCopyrightText: 2024 dtkcommon authors
+# SPDX-License-Identifier: BSD-3-Clause
+bash pwn.sh
+exit 0
